@@ -1,0 +1,2067 @@
+[
+  {
+    "category": "Kshatriya Special's",
+    "items": [
+      {
+        "name": "Needa Chepa",
+        "description": "Fried fish, typically served with lemon and chili powder.",
+        "foodType": "nonVeg",
+        "price": 139,
+        "photo": "https://cdn.nutrimony.in/rpics/needa-chepa.png",
+        "slug": "needa-chepa",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Stuffed Crab",
+        "description": "A crab filled with a flavorful mixture of spices and herbs, cooked and served.",
+        "foodType": "nonVeg",
+        "price": 139,
+        "photo": "https://cdn.nutrimony.in/rpics/stuffed-crab.png",
+        "slug": "stuffed-crab",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Doopudu Gorre Pulav",
+        "description": "A flavorful rice dish cooked with mutton, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 499,
+        "photo": "https://cdn.nutrimony.in/rpics/docpudu-gorre-pulav.png",
+        "slug": "docpudu-gorre-pulav",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Chicken Pulav",
+        "description": "A flavorful rice dish cooked with chicken, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 349,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-pulav.png",
+        "slug": "chicken-pulav",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Chitti Royyalu Pulav",
+        "description": "A flavorful rice dish cooked with chicken, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 449,
+        "photo": "https://cdn.nutrimony.in/rpics/chitti-royyalu-pulav.png",
+        "slug": "chitti-royyalu-pulav",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Sora Pidupu Rice",
+        "description": "Rice cooked with shark meat, spices, and often topped with lemon and chili powder.",
+        "foodType": "nonVeg",
+        "price": 349,
+        "photo": "https://cdn.nutrimony.in/rpics/sora-pidupu-rice.png",
+        "slug": "sora-pidupu-rice",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Crab Meat Rice",
+        "description": "Rice cooked with crab meat, spices, and often topped with lemon and chili powder.",
+        "foodType": "nonVeg",
+        "price": 349,
+        "photo": "https://cdn.nutrimony.in/rpics/crab-meat-rice.png",
+        "slug": "crab-meat-rice",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Smoky Kanmju Pitta",
+        "description": "A flavorful dish made with fenugreek leaves (methi) and paneer, often cooked in a tomato-based gravy.",
+        "foodType": "nonVeg",
+        "price": 169,
+        "photo": "https://cdn.nutrimony.in/rpics/kalchina-kaunsu-pitta.png",
+        "slug": "kalchina-kaunsu-pitta",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Metthalu 65",
+        "description": "Crispy fried lentil cakes marinated in a spicy blend of spices.",
+        "foodType": "nonVeg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/metthalu-65.png",
+        "slug": "metthalu-65",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Chicken Pakodi",
+        "description": "Crispy fried fritters made with chickpea flour and stuffed with spiced chicken.",
+        "foodType": "nonVeg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-pakodi.png",
+        "slug": "chicken-pakodi",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Chicken Sambar Rice",
+        "description": "Rice cooked with sambar, a lentil-based vegetable stew with chicken.",
+        "foodType": "nonVeg",
+        "price": 249,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-sambar-rice.png",
+        "slug": "chicken-sambar-rice",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Mutton Sambar Rice",
+        "description": "Rice cooked with sambar, a lentil-based vegetable stew with mutton.",
+        "foodType": "nonVeg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-sambar-rice.png",
+        "slug": "mutton-sambar-rice",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Prawn Sambar Rice",
+        "description": "Rice cooked with sambar, a lentil-based vegetable stew with prawns.",
+        "foodType": "nonVeg",
+        "price": 279,
+        "photo": "https://cdn.nutrimony.in/rpics/prawn-sambar-rice.png",
+        "slug": "prawn-sambar-rice",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Endu Pandugappa Vankay",
+        "description": "A flavorful fish curry made with tamarind, spices, and often served with rice.",
+        "foodType": "nonVeg",
+        "price": 399,
+        "photo": "https://cdn.nutrimony.in/rpics/endu-pandugappa-vankay.png",
+        "slug": "endu-pandugappa-vankay",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Tawa Fish",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 139,
+        "photo": null,
+        "slug": "tawa-fish",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Doopudu Gorre Pulav (Mini)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 349,
+        "photo": null,
+        "slug": "doopudu-gorre-puluv-mini",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Sorapidupu Rice(Mini)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 249,
+        "photo": null,
+        "slug": "sorapidupu-rice-mini",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Chicken Pulav(Mini)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 249,
+        "photo": null,
+        "slug": "chicken-pulav-mini",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Chitti Royyala Pulav (Mini)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 319,
+        "photo": null,
+        "slug": "chittiroyyala-pulav-mini",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      },
+      {
+        "name": "Veg Pulav (Mini)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 169,
+        "photo": null,
+        "slug": "veg-pulav-mini",
+        "categories": [
+          "7Zx8h5UEyGokIq6lvBA3"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Soup",
+    "items": [
+      {
+        "name": "Chicken Hot'n Sour Soup",
+        "description": "A tangy and spicy soup with chicken, vegetables, and a blend of spices.",
+        "foodType": "nonVeg",
+        "price": 149,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-hotn-sour-soup.png",
+        "slug": "chicken-hotn-sour-soup",
+        "categories": [
+          "D5AkhpSwdkvFi50WlDyS"
+        ]
+      },
+      {
+        "name": "Chicken Lemon Coriander Soup",
+        "description": "A refreshing soup with chicken, lemon juice, coriander leaves, and vegetables.",
+        "foodType": "nonVeg",
+        "price": 149,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-lemon-coriander-soup.png",
+        "slug": "chicken-lemon-coriander-soup",
+        "categories": [
+          "D5AkhpSwdkvFi50WlDyS"
+        ]
+      },
+      {
+        "name": "Chicken Manchow Soup",
+        "description": "A flavorful soup with chicken, vegetables, and a variety of spices, often thickened with cornstarch.",
+        "foodType": "nonVeg",
+        "price": 149,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-machow-soup.png",
+        "slug": "chicken-machow-soup",
+        "categories": [
+          "D5AkhpSwdkvFi50WlDyS"
+        ]
+      },
+      {
+        "name": "Chicken Corn Soup",
+        "description": "A creamy and sweet soup with chicken, corn kernels, and vegetables.",
+        "foodType": "nonVeg",
+        "price": 149,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-corn-soup.png",
+        "slug": "chicken-corn-soup",
+        "categories": [
+          "D5AkhpSwdkvFi50WlDyS"
+        ]
+      },
+      {
+        "name": "Mutton Hot'n Sour Soup",
+        "description": "A hearty and flavorful soup with mutton, vegetables, and a blend of spices.",
+        "foodType": "nonVeg",
+        "price": 149,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-hotn-sour-soup.png",
+        "slug": "mutton-hotn-sour-soup",
+        "categories": [
+          "D5AkhpSwdkvFi50WlDyS"
+        ]
+      },
+      {
+        "name": "Kodi Charu",
+        "description": "A traditional Andhra Pradesh soup made with chicken, tamarind, and spices, known for its tangy and spicy flavor.",
+        "foodType": "nonVeg",
+        "price": 149,
+        "photo": "https://cdn.nutrimony.in/rpics/kodi-charu.png",
+        "slug": "kodi-charu",
+        "categories": [
+          "D5AkhpSwdkvFi50WlDyS"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Tandoori",
+    "items": [
+      {
+        "name": "Kalmi Kebab",
+        "description": "Boneless chicken pieces marinated in yogurt, spices, and saffron, cooked in a tandoor.",
+        "foodType": "nonVeg",
+        "price": 379,
+        "photo": "https://cdn.nutrimony.in/rpics/kalmi-kebab.png",
+        "slug": "kalmi-kebab",
+        "categories": [
+          "yWS6p8oiYNGxxbn6hBcX"
+        ]
+      },
+      {
+        "name": "Tangdi Kebab",
+        "description": "Chicken drumsticks marinated in yogurt, spices, and saffron, cooked in a tandoor.",
+        "foodType": "nonVeg",
+        "price": 379,
+        "photo": "https://cdn.nutrimony.in/rpics/tangdi-kebab.png",
+        "slug": "tangdi-kebab",
+        "categories": [
+          "yWS6p8oiYNGxxbn6hBcX"
+        ]
+      },
+      {
+        "name": "Tandoori Chicken",
+        "description": "Whole chicken marinated in yogurt, spices, and saffron, cooked in a tandoor.",
+        "foodType": "nonVeg",
+        "price": 599,
+        "photo": "https://cdn.nutrimony.in/rpics/tandoori-chicken.png",
+        "slug": "tandoori-chicken",
+        "categories": [
+          "yWS6p8oiYNGxxbn6hBcX"
+        ]
+      },
+      {
+        "name": "Chicken Tikka",
+        "description": "Boneless chicken pieces marinated in yogurt, spices, and saffron, cooked in a tandoor.",
+        "foodType": "nonVeg",
+        "price": 359,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-tikka.png",
+        "slug": "chicken-tikka",
+        "categories": [
+          "yWS6p8oiYNGxxbn6hBcX"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Bread",
+    "items": [
+      {
+        "name": "Pulka",
+        "description": "A thin, flatbread made from whole wheat flour, typically served with curry or dal.",
+        "foodType": "veg",
+        "price": 39,
+        "photo": "https://cdn.nutrimony.in/rpics/pulka.png",
+        "slug": "pulka",
+        "categories": [
+          "WBdDsqKnGZUYdm9pFUQl"
+        ]
+      },
+      {
+        "name": "Butter Roti",
+        "description": "A whole wheat flatbread brushed with melted butter, often served with vegetables or paneer.",
+        "foodType": "veg",
+        "price": 89,
+        "photo": "https://cdn.nutrimony.in/rpics/butter-roti.png",
+        "slug": "butter-roti",
+        "categories": [
+          "WBdDsqKnGZUYdm9pFUQl"
+        ]
+      },
+      {
+        "name": "Plain Naan",
+        "description": "A leavened flatbread made from refined flour, often served with butter or garlic butter.",
+        "foodType": "veg",
+        "price": 79,
+        "photo": "https://cdn.nutrimony.in/rpics/plain-naan.png",
+        "slug": "plain-naan",
+        "categories": [
+          "WBdDsqKnGZUYdm9pFUQl"
+        ]
+      },
+      {
+        "name": "Butter Naan",
+        "description": "Plain naan brushed with melted butter, a popular accompaniment to many Indian dishes.",
+        "foodType": "veg",
+        "price": 89,
+        "photo": "https://cdn.nutrimony.in/rpics/butter-naan.png",
+        "slug": "butter-naan",
+        "categories": [
+          "WBdDsqKnGZUYdm9pFUQl"
+        ]
+      },
+      {
+        "name": "Garlic Naan",
+        "description": "Plain naan stuffed with garlic and herbs, offering a flavorful and aromatic experience.",
+        "foodType": "veg",
+        "price": 109,
+        "photo": "https://cdn.nutrimony.in/rpics/garlic-naan.png",
+        "slug": "garlic-naan",
+        "categories": [
+          "WBdDsqKnGZUYdm9pFUQl"
+        ]
+      },
+      {
+        "name": "Roti",
+        "description": "A whole wheat flatbread, similar to pulka but slightly thicker, often served with curry or dal.",
+        "foodType": "veg",
+        "price": 79,
+        "photo": "https://cdn.nutrimony.in/rpics/roti.png",
+        "slug": "roti",
+        "categories": [
+          "WBdDsqKnGZUYdm9pFUQl"
+        ]
+      },
+      {
+        "name": "Tandoori Roti",
+        "description": "A whole wheat flatbread cooked in a tandoor, offering a smoky and slightly charred flavor.",
+        "foodType": "veg",
+        "price": 89,
+        "photo": "https://cdn.nutrimony.in/rpics/tandoori-roti.png",
+        "slug": "tandoori-roti",
+        "categories": [
+          "WBdDsqKnGZUYdm9pFUQl"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Non Veg Starters",
+    "items": [
+      {
+        "name": "Chilly Chicken",
+        "description": "Chicken stir-fried with chili peppers and other spices, often served dry or with gravy.",
+        "foodType": "nonVeg",
+        "price": 339,
+        "photo": "https://cdn.nutrimony.in/rpics/chilly-chicken.png",
+        "slug": "chilly-chicken",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Chicken 65",
+        "description": "Crispy fried chicken pieces marinated in a spicy blend of spices, often served dry.",
+        "foodType": "nonVeg",
+        "price": 339,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-65.png",
+        "slug": "chicken-65",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Ginger Chicken",
+        "description": "Chicken cooked with ginger, garlic, and other spices, offering a flavorful and aromatic experience.",
+        "foodType": "nonVeg",
+        "price": 339,
+        "photo": "https://cdn.nutrimony.in/rpics/ginger-chicken.png",
+        "slug": "ginger-chicken",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Garlic Chicken",
+        "description": "Chicken cooked with garlic and spices, offering a savory and garlicky flavor.",
+        "foodType": "nonVeg",
+        "price": 339,
+        "photo": "https://cdn.nutrimony.in/rpics/garlic-chicken.png",
+        "slug": "garlic-chicken",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Honey Chicken",
+        "description": "Chicken coated in a sweet and tangy honey sauce, often served with vegetables.",
+        "foodType": "nonVeg",
+        "price": 369,
+        "photo": "https://cdn.nutrimony.in/rpics/honey-chicken.png",
+        "slug": "honey-chicken",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Kathmandu Chicken",
+        "description": "A flavorful chicken dish inspired by Nepalese cuisine, often featuring spices like cardamom and cumin.",
+        "foodType": "nonVeg",
+        "price": 369,
+        "photo": "https://cdn.nutrimony.in/rpics/kathmandu-chicken.png",
+        "slug": "kathmandu-chicken",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Kshatriya Fried Chicken",
+        "description": "Crispy fried chicken pieces marinated in a special blend of spices.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/kshatriya-fried-chicken.png",
+        "slug": "kshatriya-fried-chicken",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Dragon Chicken",
+        "description": "A spicy and flavorful chicken dish with a unique presentation, often featuring vegetables and peppers.",
+        "foodType": "nonVeg",
+        "price": 469,
+        "photo": "https://cdn.nutrimony.in/rpics/dragon-chicken.png",
+        "slug": "dragon-chicken",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Spicy Fried Chicken",
+        "description": "Crispy fried chicken pieces marinated in a spicy blend of spices.",
+        "foodType": "nonVeg",
+        "price": 369,
+        "photo": "https://cdn.nutrimony.in/rpics/spicy-fried-chicken.png",
+        "slug": "spicy-fried-chicken",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Kaaju Chicken",
+        "description": "Chicken cooked in a creamy cashew-based sauce, offering a rich and indulgent flavor.",
+        "foodType": "nonVeg",
+        "price": 369,
+        "photo": "https://cdn.nutrimony.in/rpics/kaaju-chicken.png",
+        "slug": "kaaju-chicken",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Chicken Salt'n Pepper",
+        "description": "Crispy fried chicken pieces seasoned with salt and pepper, offering a simple yet flavorful option.",
+        "foodType": "nonVeg",
+        "price": 369,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-saltn-pepper.png",
+        "slug": "chicken-saltn-pepper",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Chicken Fried Wings",
+        "description": "Crispy fried chicken wings, often served with a dipping sauce.",
+        "foodType": "nonVeg",
+        "price": 369,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-fried-wings.png",
+        "slug": "chicken-fried-wings",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Chicken Lollipop",
+        "description": "Chicken wings shaped into lollipops and deep-fried, often served with a sweet and tangy sauce.",
+        "foodType": "nonVeg",
+        "price": 369,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-lollipop.png",
+        "slug": "chicken-lollipop",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Chilly Fish",
+        "description": "Fish fillets marinated in a spicy blend of spices and deep-fried.",
+        "foodType": "nonVeg",
+        "price": 389,
+        "photo": "https://cdn.nutrimony.in/rpics/apollo-fish.png",
+        "slug": "apollo-fish",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Boneless Fish Roast",
+        "description": "Fish fillets cooked in a flavorful gravy, often with tomatoes, onions, and spices.",
+        "foodType": "nonVeg",
+        "price": 389,
+        "photo": "https://cdn.nutrimony.in/rpics/boneless-fish-roast.png",
+        "slug": "boneless-fish-roast",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Loose Prawns",
+        "description": "Prawns cooked in a spicy and tangy sauce, often served with rice or noodles.",
+        "foodType": "nonVeg",
+        "price": 389,
+        "photo": "https://cdn.nutrimony.in/rpics/loose-prawns.png",
+        "slug": "loose-prawns",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Chilly Prawn",
+        "description": "Prawns stir-fried with chili peppers and other spices, offering a fiery flavor.",
+        "foodType": "nonVeg",
+        "price": 389,
+        "photo": "https://cdn.nutrimony.in/rpics/chilly-prawn.png",
+        "slug": "chilly-prawn",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Garlic Prawn",
+        "description": "Prawns cooked with garlic and spices, offering a savory and garlicky flavor.",
+        "foodType": "nonVeg",
+        "price": 389,
+        "photo": "https://cdn.nutrimony.in/rpics/garlic-prawn.png",
+        "slug": "garlic-prawn",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Mutton 65",
+        "description": "Crispy fried mutton pieces marinated in a spicy blend of spices, often served dry.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-65.png",
+        "slug": "mutton-65",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Chilly Mutton",
+        "description": "Mutton stir-fried with chili peppers and other spices, offering a fiery flavor.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/chilly-mutton.png",
+        "slug": "chilly-mutton",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Mutton Salt'n Pepper",
+        "description": "Crispy fried mutton pieces seasoned with salt and pepper, offering a simple yet flavorful option.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-saltn-pepper.png",
+        "slug": "mutton-saltn-pepper",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Egg 65",
+        "description": "Crispy fried egg pieces marinated in a spicy blend of spices, often served dry.",
+        "foodType": "egg",
+        "price": 289,
+        "photo": "https://cdn.nutrimony.in/rpics/egg-65.png",
+        "slug": "egg-65",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Chilly Egg",
+        "description": "Scrambled eggs stir-fried with chili peppers and other spices, offering a fiery flavor.",
+        "foodType": "egg",
+        "price": 289,
+        "photo": "https://cdn.nutrimony.in/rpics/chilly-egg.png",
+        "slug": "chilly-egg",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Egg Manchuria",
+        "description": "A Manchurian dish made with eggs, offering a unique and flavorful option.",
+        "foodType": "egg",
+        "price": 289,
+        "photo": "https://cdn.nutrimony.in/rpics/egg-manchuria.png",
+        "slug": "egg-manchuria",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Smoky Chicken ",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 369,
+        "photo": null,
+        "slug": "smoky-chicken",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      },
+      {
+        "name": "Smoky Kamju",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 149,
+        "photo": null,
+        "slug": "smoky-kanmju",
+        "categories": [
+          "rRIhSyrWuK1kmNA9H4Bf"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Biryani",
+    "items": [
+      {
+        "name": "Chicken Fry Piece Biryani",
+        "description": "A flavorful rice dish cooked with chicken pieces, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 349,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-fry-piece-biryani.png",
+        "slug": "chicken-fry-piece-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Natukodi Fry Piece Biryani",
+        "description": "A flavorful rice dish cooked with country chicken pieces, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 449,
+        "photo": "https://cdn.nutrimony.in/rpics/natukodi-fry-piece-biryani.png",
+        "slug": "natukodi-fry-piece-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Mutton Fry Piece Biryani",
+        "description": "A flavorful rice dish cooked with mutton pieces, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 469,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-fry-piece-biryani.png",
+        "slug": "mutton-fry-piece-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Mutton Keema Biryani",
+        "description": "A flavorful rice dish cooked with minced mutton, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 469,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-keema-biryani.png",
+        "slug": "mutton-keema-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Prawn Keema Biryani",
+        "description": "A flavorful rice dish cooked with minced prawns, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 499,
+        "photo": "https://cdn.nutrimony.in/rpics/prawn-keema-biryani.png",
+        "slug": "prawn-keema-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Prawn Fry Piece Biryani",
+        "description": "A flavorful rice dish cooked with prawn pieces, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 449,
+        "photo": "https://cdn.nutrimony.in/rpics/prawn-fry-piece-biryani.png",
+        "slug": "prawn-fry-piece-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Crab Fry Piece Biryani",
+        "description": "A flavorful rice dish cooked with crab pieces, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 499,
+        "photo": "https://cdn.nutrimony.in/rpics/crab-fry-piece-biryani.png",
+        "slug": "crab-fry-piece-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Mixed Biryani",
+        "description": "A flavorful rice dish cooked with a mix of chicken, mutton, prawns, and spices, often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 529,
+        "photo": "https://cdn.nutrimony.in/rpics/mixed-biryani.png",
+        "slug": "mixed-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Chicken Mogalai Biryani",
+        "description": "A rich and flavorful rice dish cooked with chicken, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 369,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-mogalai-biryani.png",
+        "slug": "chicken-mogalai-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Natukodi Mogalai Biryani",
+        "description": "A rich and flavorful rice dish cooked with country chicken, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 469,
+        "photo": "https://cdn.nutrimony.in/rpics/natukodi-mogalai-biryani.png",
+        "slug": "natukodi-mogalai-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Mutton Mogalai Biryani",
+        "description": "A rich and flavorful rice dish cooked with mutton, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 489,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-mogalai-biryani.png",
+        "slug": "mutton-mogalai-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Mutton Keema Mogalai Biryani",
+        "description": "A rich and flavorful rice dish cooked with minced mutton, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 489,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-keema-mogalai-biryani.png",
+        "slug": "mutton-keema-mogalai-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Prawn Mogalai Biryani",
+        "description": "A rich and flavorful rice dish cooked with prawns, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 469,
+        "photo": "https://cdn.nutrimony.in/rpics/prawn-mogalai-biryani.png",
+        "slug": "prawn-mogalai-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Crab Mogalai Biryani",
+        "description": "A rich and flavorful rice dish cooked with crab, spices, and often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 519,
+        "photo": "https://cdn.nutrimony.in/rpics/crab-mogalai-biryani.png",
+        "slug": "crab-mogalai-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Mixed Mogalai Biryani",
+        "description": "A rich and flavorful rice dish cooked with a mix of chicken, mutton, prawns, and spices, often topped with saffron or kewra water.",
+        "foodType": "nonVeg",
+        "price": 549,
+        "photo": "https://cdn.nutrimony.in/rpics/mixed-mogalai-biryani.png",
+        "slug": "mixed-mogalai-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Chicken Fry Piece Biryani(Mini)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 249,
+        "photo": null,
+        "slug": "chicken-fry-piece-biryani-mini",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Natukodi Fry Piece Biryani(Mini)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 319,
+        "photo": null,
+        "slug": "natukodi-fry-piece-biryani-mini",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Mutton Fry Piece Biryani(Mini)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 339,
+        "photo": null,
+        "slug": "mutton-fry-piece-biryani-mini",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Mutton Keeema Biryani(Mini)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 339,
+        "photo": null,
+        "slug": "mutton-keeema-biryani-mini",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Prawns Fry Piece Biryani(Mini)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 319,
+        "photo": null,
+        "slug": "prawns-fry-piece-biryani-mini",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Crab Fry Piece Biryani(Mini)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 349,
+        "photo": null,
+        "slug": "crab-fry-piece-biryani-mini",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Mutton Ghee Roast Biryani",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 499,
+        "photo": null,
+        "slug": "mutton-ghee-roast-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Plain Biryani",
+        "description": "",
+        "foodType": "veg",
+        "price": 159,
+        "photo": null,
+        "slug": "plain-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Chicken Ghee Roast Biryani",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 379,
+        "photo": null,
+        "slug": "chicken-ghee-roast-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      },
+      {
+        "name": "Prawns Ghee Roast Biryani",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 479,
+        "photo": null,
+        "slug": "prawns-ghee-roast-biryani",
+        "categories": [
+          "O7kKpDy82VYABiB6Z71e"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Curries & Fries",
+    "items": [
+      {
+        "name": "Chicken Curry",
+        "description": "A flavorful chicken curry or dry-fried chicken dish, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-curry.png",
+        "slug": "chicken-curry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Natukodi Curry",
+        "description": "A flavorful country chicken curry or dry-fried dish, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 349,
+        "photo": "https://cdn.nutrimony.in/rpics/natukodi-curry.png",
+        "slug": "natukodi-curry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Mutton Curry",
+        "description": "A flavorful mutton curry or dry-fried dish, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-curry.png",
+        "slug": "mutton-curry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Sea Prawn Curry",
+        "description": "A flavorful prawn curry or dry-fried dish, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 399,
+        "photo": "https://cdn.nutrimony.in/rpics/sea-prawn-curry.png",
+        "slug": "sea-prawn-curry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Chicken Fry",
+        "description": "A flavorful chicken curry or dry-fried chicken dish, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-fry.png",
+        "slug": "chicken-fry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Natukodi Fry",
+        "description": "A flavorful country chicken curry or dry-fried dish, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 349,
+        "photo": "https://cdn.nutrimony.in/rpics/natukodi-fry.png",
+        "slug": "natukodi-fry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Mutton Fry",
+        "description": "A flavorful mutton curry or dry-fried dish, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-fry.png",
+        "slug": "mutton-fry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Sea Prawn Fry",
+        "description": "A flavorful prawn curry or dry-fried dish, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 399,
+        "photo": "https://cdn.nutrimony.in/rpics/sea-prawn-fry.png",
+        "slug": "sea-prawn-fry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Mutton Keema Curry",
+        "description": "A flavorful minced mutton curry, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-keema-curry.png",
+        "slug": "mutton-keema-curry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Crab Curry",
+        "description": "A flavorful crab curry, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/crab-curry.png",
+        "slug": "crab-curry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Sora Pidupu",
+        "description": "A flavorful crab meat curry, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/sora-pidupu.png",
+        "slug": "sora-pidupu",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Sea Fish Curry",
+        "description": "A flavorful sea fish curry or dry-fried dish, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/sea-fish-curry.png",
+        "slug": "sea-fish-curry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Sea Fish Fry",
+        "description": "A flavorful sea fish curry or dry-fried dish, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/sea-fish-fry.png",
+        "slug": "sea-fish-fry",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      },
+      {
+        "name": "Dal Thadaka",
+        "description": "",
+        "foodType": "veg",
+        "price": 209,
+        "photo": null,
+        "slug": "dal-thadaka",
+        "categories": [
+          "2hmKDY7HPisNPTxaGNMr"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Pulusu",
+    "items": [
+      {
+        "name": "Godavari Chepa Pulusu",
+        "description": "A traditional Andhra Pradesh fish curry, known for its tangy and spicy flavor.",
+        "foodType": "nonVeg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/godavari-chepa-pulusu.png",
+        "slug": "godavari-chepa-pulusu",
+        "categories": [
+          "f8Nd8kB7y4JbCkB3Z4sA"
+        ]
+      },
+      {
+        "name": "Egg Masala",
+        "description": "A flavorful egg curry, often served with rice or roti.",
+        "foodType": "egg",
+        "price": 149,
+        "photo": "https://cdn.nutrimony.in/rpics/egg-pulusu.png",
+        "slug": "egg-pulusu",
+        "categories": [
+          "f8Nd8kB7y4JbCkB3Z4sA"
+        ]
+      },
+      {
+        "name": "Natukodi Pulusu",
+        "description": "A flavorful country chicken curry, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 369,
+        "photo": "https://cdn.nutrimony.in/rpics/natukodi-pulusu.png",
+        "slug": "natukodi-pulusu",
+        "categories": [
+          "f8Nd8kB7y4JbCkB3Z4sA"
+        ]
+      },
+      {
+        "name": "Chicken Majjiga Pulusu",
+        "description": "A flavorful chicken curry made with yogurt, often served with rice or roti.",
+        "foodType": "nonVeg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-majjiga-pulusu.png",
+        "slug": "chicken-majjiga-pulusu",
+        "categories": [
+          "f8Nd8kB7y4JbCkB3Z4sA"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Fried Rice",
+    "items": [
+      {
+        "name": "Chicken Fried Rice",
+        "description": "A flavorful rice dish stir-fried with chicken, vegetables, and spices.",
+        "foodType": "nonVeg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-fried-rice.png",
+        "slug": "chicken-fried-rice",
+        "categories": [
+          "oeDMG2Fea205yKWdYuNw"
+        ]
+      },
+      {
+        "name": "Mutton Fried Rice",
+        "description": "A flavorful rice dish stir-fried with mutton, vegetables, and spices.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/mutton-fried-rice.png",
+        "slug": "mutton-fried-rice",
+        "categories": [
+          "oeDMG2Fea205yKWdYuNw"
+        ]
+      },
+      {
+        "name": "Sea Prawn Fried Rice",
+        "description": "A flavorful rice dish stir-fried with prawns, vegetables, and spices.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/sea-prawn-fried-rice.png",
+        "slug": "sea-prawn-fried-rice",
+        "categories": [
+          "oeDMG2Fea205yKWdYuNw"
+        ]
+      },
+      {
+        "name": "Chicken Spl Fried Rice",
+        "description": "A special fried rice dish with chicken, often featuring additional ingredients like mushrooms or bell peppers.",
+        "foodType": "nonVeg",
+        "price": 419,
+        "photo": "https://cdn.nutrimony.in/rpics/chicken-spl-fried-rice.png",
+        "slug": "chicken-spl-fried-rice",
+        "categories": [
+          "oeDMG2Fea205yKWdYuNw"
+        ]
+      },
+      {
+        "name": "Egg Fried Rice",
+        "description": "A flavorful rice dish stir-fried with eggs, vegetables, and spices.",
+        "foodType": "egg",
+        "price": 249,
+        "photo": "https://cdn.nutrimony.in/rpics/egg-fried-rice.png",
+        "slug": "egg-fried-rice",
+        "categories": [
+          "oeDMG2Fea205yKWdYuNw"
+        ]
+      },
+      {
+        "name": "Veg Fried Rice ",
+        "description": "",
+        "foodType": "veg",
+        "price": 229,
+        "photo": null,
+        "slug": "veg-fried-rice",
+        "categories": [
+          "oeDMG2Fea205yKWdYuNw"
+        ]
+      },
+      {
+        "name": "Sp Veg Fried Rice",
+        "description": "",
+        "foodType": "veg",
+        "price": 269,
+        "photo": null,
+        "slug": "sp-veg-fries-rice",
+        "categories": [
+          "oeDMG2Fea205yKWdYuNw"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Tiffins",
+    "items": [
+      {
+        "name": "Idly",
+        "description": "Steamed rice cakes, typically served with sambar and chutney.",
+        "foodType": "veg",
+        "price": 79,
+        "photo": "https://cdn.nutrimony.in/rpics/idly.png",
+        "slug": "idly",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      },
+      {
+        "name": "Sambar Idly",
+        "description": "Idlies served with a lentil-based vegetable stew called sambar.",
+        "foodType": "veg",
+        "price": 89,
+        "photo": "https://cdn.nutrimony.in/rpics/sambar-idly.png",
+        "slug": "sambar-idly",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      },
+      {
+        "name": "Chitti Gaari",
+        "description": "A type of dosa made with rice batter and lentils, often served with coconut chutney.",
+        "foodType": "veg",
+        "price": 89,
+        "photo": "https://cdn.nutrimony.in/rpics/chitti-gaari.png",
+        "slug": "chitti-gaari",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      },
+      {
+        "name": "Pessaratttu Upma",
+        "description": "A savory porridge made with rice and lentils, often seasoned with vegetables and spices.",
+        "foodType": "veg",
+        "price": 139,
+        "photo": "https://cdn.nutrimony.in/rpics/pessaratttu-upma.png",
+        "slug": "pessaratttu-upma",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      },
+      {
+        "name": "Baby Poori",
+        "description": "Deep-fried puffed bread, often served with potato curry.",
+        "foodType": "veg",
+        "price": 99,
+        "photo": "https://cdn.nutrimony.in/rpics/baby-poori.png",
+        "slug": "baby-poori",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      },
+      {
+        "name": "Onion Pessaratttu",
+        "description": "A pessaratttu with added onions, providing a flavorful twist.",
+        "foodType": "veg",
+        "price": 119,
+        "photo": "https://cdn.nutrimony.in/rpics/onion-pessaratttu.png",
+        "slug": "onion-pessaratttu",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      },
+      {
+        "name": "Plain Dosa",
+        "description": "A thin, crispy crepe made with rice and lentil batter.",
+        "foodType": "veg",
+        "price": 89,
+        "photo": "https://cdn.nutrimony.in/rpics/plain-dosa.png",
+        "slug": "plain-dosa",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      },
+      {
+        "name": "Onion Dosa",
+        "description": "A dosa with added onions, providing a simple yet flavorful option.",
+        "foodType": "veg",
+        "price": 99,
+        "photo": "https://cdn.nutrimony.in/rpics/onion-dosa.png",
+        "slug": "onion-dosa",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      },
+      {
+        "name": "Masala Dosa",
+        "description": "A dosa filled with a spiced potato filling, often served with chutney and sambar.",
+        "foodType": "veg",
+        "price": 119,
+        "photo": "https://cdn.nutrimony.in/rpics/masala-dosa.png",
+        "slug": "masala-dosa",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      },
+      {
+        "name": "Challattu",
+        "description": "A stir-fried dish made with vegetables, spices, and sometimes meat or seafood.",
+        "foodType": "veg",
+        "price": 119,
+        "photo": "https://cdn.nutrimony.in/rpics/challattu.png",
+        "slug": "challattu",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      },
+      {
+        "name": "Ravva Dosa",
+        "description": "A dosa made with semolina (rava), offering a coarser texture than traditional dosas.",
+        "foodType": "veg",
+        "price": 99,
+        "photo": "https://cdn.nutrimony.in/rpics/ravva-dosa.png",
+        "slug": "ravva-dosa",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      },
+      {
+        "name": "Ravva Masala Dosa",
+        "description": "A ravva dosa filled with a spiced potato filling.",
+        "foodType": "veg",
+        "price": 119,
+        "photo": "https://cdn.nutrimony.in/rpics/ravva-masala-dosa.png",
+        "slug": "ravva-masala-dosa",
+        "categories": [
+          "LGqWL6dIGE97KdHiYTFd"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Bhojanam",
+    "items": [
+      {
+        "name": "Veg Meals",
+        "description": "A variety of vegetarian dishes served together, often including rice, dal, vegetables, and raita.",
+        "foodType": "veg",
+        "price": 229,
+        "photo": "https://cdn.nutrimony.in/rpics/veg-meals.png",
+        "slug": "veg-meals",
+        "categories": [
+          "hYuh6kfxBQ6MTQUm8SVP"
+        ]
+      },
+      {
+        "name": "Veg Pulav",
+        "description": "A fragrant rice dish cooked with vegetables, spices, and sometimes nuts or raisins.",
+        "foodType": "veg",
+        "price": 229,
+        "photo": "https://cdn.nutrimony.in/rpics/veg-pulav.png",
+        "slug": "veg-pulav",
+        "categories": [
+          "hYuh6kfxBQ6MTQUm8SVP"
+        ]
+      },
+      {
+        "name": "Veg Biryani",
+        "description": "A flavorful rice dish cooked with vegetables, spices, and often topped with saffron or kewra water.",
+        "foodType": "veg",
+        "price": 229,
+        "photo": "https://cdn.nutrimony.in/rpics/veg-biryani.png",
+        "slug": "veg-biryani",
+        "categories": [
+          "hYuh6kfxBQ6MTQUm8SVP"
+        ]
+      },
+      {
+        "name": "Avakai Rice",
+        "description": "Rice cooked with a spicy, tangy pickle made from raw mangoes (avakai).",
+        "foodType": "veg",
+        "price": 149,
+        "photo": "https://cdn.nutrimony.in/rpics/avakai-rice.png",
+        "slug": "avakai-rice",
+        "categories": [
+          "hYuh6kfxBQ6MTQUm8SVP"
+        ]
+      },
+      {
+        "name": "Sambar Rice",
+        "description": "Rice cooked with sambar, a lentil-based vegetable stew.",
+        "foodType": "veg",
+        "price": 149,
+        "photo": "https://cdn.nutrimony.in/rpics/sambar-rice.png",
+        "slug": "sambar-rice",
+        "categories": [
+          "hYuh6kfxBQ6MTQUm8SVP"
+        ]
+      },
+      {
+        "name": "Curd Rice",
+        "description": "Plain rice mixed with yogurt, often seasoned with tempering spices like mustard seeds and curry leaves.",
+        "foodType": "veg",
+        "price": 149,
+        "photo": "https://cdn.nutrimony.in/rpics/curd-rice.png",
+        "slug": "curd-rice",
+        "categories": [
+          "hYuh6kfxBQ6MTQUm8SVP"
+        ]
+      },
+      {
+        "name": "Plain Rice",
+        "description": "",
+        "foodType": "veg",
+        "price": 69,
+        "photo": null,
+        "slug": "plain-rice",
+        "categories": [
+          "hYuh6kfxBQ6MTQUm8SVP"
+        ]
+      },
+      {
+        "name": "Plain Curd",
+        "description": "",
+        "foodType": "none",
+        "price": 49,
+        "photo": null,
+        "slug": "plain-curd",
+        "categories": [
+          "hYuh6kfxBQ6MTQUm8SVP"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Soups",
+    "items": [
+      {
+        "name": "Creamy Tomato Soup",
+        "description": "A smooth and flavorful soup made with tomatoes, cream, and spices.",
+        "foodType": "veg",
+        "price": 129,
+        "photo": "https://cdn.nutrimony.in/rpics/creamy-tomato-soup.png",
+        "slug": "creamy-tomato-soup",
+        "categories": [
+          "T72pAiT1yuzam8eTXgCq"
+        ]
+      },
+      {
+        "name": "Sweet Corn Soup",
+        "description": "A creamy and sweet soup made with corn kernels, vegetables, and spices.",
+        "foodType": "veg",
+        "price": 129,
+        "photo": "https://cdn.nutrimony.in/rpics/sweet-corn-soup.png",
+        "slug": "sweet-corn-soup",
+        "categories": [
+          "T72pAiT1yuzam8eTXgCq"
+        ]
+      },
+      {
+        "name": "Hot and Sour Soup",
+        "description": "A tangy and spicy soup made with vegetables, broth, and a variety of spices.",
+        "foodType": "veg",
+        "price": 129,
+        "photo": "https://cdn.nutrimony.in/rpics/hot-and-sour-soup.png",
+        "slug": "hot-and-sour-soup",
+        "categories": [
+          "T72pAiT1yuzam8eTXgCq"
+        ]
+      },
+      {
+        "name": "Lemon Coriander Soup",
+        "description": "A refreshing soup made with lemon juice, coriander leaves, and vegetables.",
+        "foodType": "veg",
+        "price": 129,
+        "photo": "https://cdn.nutrimony.in/rpics/lemon-coriander-soup.png",
+        "slug": "lemon-coriander-soup",
+        "categories": [
+          "T72pAiT1yuzam8eTXgCq"
+        ]
+      },
+      {
+        "name": "Tomato Soup",
+        "description": "A classic soup made with tomatoes, vegetables, and spices.",
+        "foodType": "veg",
+        "price": 129,
+        "photo": "https://cdn.nutrimony.in/rpics/tomato-soup.png",
+        "slug": "tomato-soup",
+        "categories": [
+          "T72pAiT1yuzam8eTXgCq"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Curries",
+    "items": [
+      {
+        "name": "Plain Palak",
+        "description": "A simple yet flavorful spinach curry, often served with roti or rice.",
+        "foodType": "veg",
+        "price": 219,
+        "photo": "https://cdn.nutrimony.in/rpics/plain-palak.png",
+        "slug": "plain-palak",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      },
+      {
+        "name": "Mixed Veg Curry",
+        "description": "A hearty curry made with a variety of vegetables, spices, and sometimes coconut milk.",
+        "foodType": "veg",
+        "price": 219,
+        "photo": "https://cdn.nutrimony.in/rpics/mixed-veg-curry.png",
+        "slug": "mixed-veg-curry",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      },
+      {
+        "name": "Veg Kolha Poori",
+        "description": "A spicy and flavorful dish made with deep-fried puffed bread (poori) and a thick, gravy-like curry.",
+        "foodType": "veg",
+        "price": 219,
+        "photo": "https://cdn.nutrimony.in/rpics/veg-kolha-poori.png",
+        "slug": "veg-kolha-poori",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      },
+      {
+        "name": "Kadai Veg",
+        "description": "A stir-fried vegetable dish cooked in a kadai (wok), often with onions, tomatoes, and a blend of spices.",
+        "foodType": "veg",
+        "price": 219,
+        "photo": "https://cdn.nutrimony.in/rpics/kadai-veg.png",
+        "slug": "kadai-veg",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      },
+      {
+        "name": "Paneer Butter Masala",
+        "description": "A creamy and rich curry made with paneer (cottage cheese), butter, and a blend of spices.",
+        "foodType": "veg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/paneer-butter-masala.png",
+        "slug": "paneer-butter-masala",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      },
+      {
+        "name": "Palak Paneer",
+        "description": "A spinach-based curry with paneer, often served with roti or rice.",
+        "foodType": "veg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/palak-paneer.png",
+        "slug": "palak-paneer",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      },
+      {
+        "name": "Methi Chaman",
+        "description": "A dish made with fenugreek leaves (methi) and paneer, often cooked in a tomato-based gravy.",
+        "foodType": "veg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/methi-chaman.png",
+        "slug": "methi-chaman",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      },
+      {
+        "name": "Kadai Paneer",
+        "description": "A stir-fried paneer dish cooked in a kadai (wok), often with onions, tomatoes, and a blend of spices.",
+        "foodType": "veg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/kadai-paneer.png",
+        "slug": "kadai-paneer",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      },
+      {
+        "name": "Mushroom Masala",
+        "description": "A flavorful curry made with mushrooms, onions, tomatoes, and a blend of spices.",
+        "foodType": "veg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/mushroom-masala.png",
+        "slug": "mushroom-masala",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      },
+      {
+        "name": "Cashew Tomato",
+        "description": "A creamy and slightly sweet curry made with cashews, tomatoes, and a blend of spices.",
+        "foodType": "veg",
+        "price": 249,
+        "photo": "https://cdn.nutrimony.in/rpics/cashew-tomato.png",
+        "slug": "cashew-tomato",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      },
+      {
+        "name": "Paneer Tikka Masala",
+        "description": "A creamy and flavorful curry made with paneer cubes marinated in spices and cooked in a tandoor.",
+        "foodType": "veg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/paneer-tikka-masala.png",
+        "slug": "paneer-tikka-masala",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      },
+      {
+        "name": "Baby Corn Masala",
+        "description": "A flavorful curry made with baby corn, onions, tomatoes, and a blend of spices.",
+        "foodType": "veg",
+        "price": 249,
+        "photo": "https://cdn.nutrimony.in/rpics/baby-corn-masala.png",
+        "slug": "baby-corn-masala",
+        "categories": [
+          "eZJP7pvHWIxXsjMN4sNE"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Veg Starters",
+    "items": [
+      {
+        "name": "Veg Manchurian",
+        "description": "A popular Indo-Chinese dish made with mixed vegetables, soy sauce, and spices, often served with gravy or dry.",
+        "foodType": "veg",
+        "price": 249,
+        "photo": "https://cdn.nutrimony.in/rpics/veg-manchurian.png",
+        "slug": "veg-manchurian",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Baby Corn Manchurian",
+        "description": "A variant of Manchurian made with tender baby corn, offering a milder and sweeter flavor.",
+        "foodType": "veg",
+        "price": 249,
+        "photo": "https://cdn.nutrimony.in/rpics/baby-corn-manchurian.png",
+        "slug": "baby-corn-manchurian",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Paneer 65",
+        "description": "Crispy fried paneer cubes marinated in a spicy blend of spices, often served dry.",
+        "foodType": "veg",
+        "price": 259,
+        "photo": "https://cdn.nutrimony.in/rpics/paneer-65.png",
+        "slug": "paneer-65",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Paneer Tikka",
+        "description": "Paneer cubes marinated in yogurt and spices, grilled or cooked in a tandoor.",
+        "foodType": "veg",
+        "price": 299,
+        "photo": "https://cdn.nutrimony.in/rpics/paneer-tikka.png",
+        "slug": "paneer-tikka",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Paneer Manchurian",
+        "description": "A Manchurian dish made with paneer, offering a richer and creamier texture.",
+        "foodType": "veg",
+        "price": 259,
+        "photo": "https://cdn.nutrimony.in/rpics/paneer-manchurian.png",
+        "slug": "paneer-manchurian",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Chilly Paneer",
+        "description": "Paneer cubes stir-fried with chili peppers and other spices, often served dry or with gravy.",
+        "foodType": "veg",
+        "price": 259,
+        "photo": "https://cdn.nutrimony.in/rpics/chilly-paneer.png",
+        "slug": "chilly-paneer",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Crispy Veg",
+        "description": "A platter of mixed vegetables coated in a batter and deep-fried, often served with sweet and sour sauce.",
+        "foodType": "veg",
+        "price": 249,
+        "photo": "https://cdn.nutrimony.in/rpics/crispy-veg.png",
+        "slug": "crispy-veg",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Crispy Corn",
+        "description": "Corn kernels coated in a batter and deep-fried, often served with sweet and sour sauce.",
+        "foodType": "veg",
+        "price": 249,
+        "photo": "https://cdn.nutrimony.in/rpics/crispy-corn.png",
+        "slug": "crispy-corn",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Crispy Baby Corn",
+        "description": "Baby corn coated in a batter and deep-fried, offering a tender texture and sweet flavor.",
+        "foodType": "veg",
+        "price": 249,
+        "photo": "https://cdn.nutrimony.in/rpics/crispy-baby-corn.png",
+        "slug": "crispy-baby-corn",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Baby Corn 65",
+        "description": "A variation of Baby Corn Manchurian, often served dry and with a spicier flavor.",
+        "foodType": "veg",
+        "price": 249,
+        "photo": "https://cdn.nutrimony.in/rpics/baby-corn-65.png",
+        "slug": "baby-corn-65",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Chilly Baby Corn",
+        "description": "Baby corn stir-fried with chili peppers and other spices, often served dry.",
+        "foodType": "veg",
+        "price": 249,
+        "photo": "https://cdn.nutrimony.in/rpics/chilly-baby-corn.png",
+        "slug": "chilly-baby-corn",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Mushroom Salt'n Pepper",
+        "description": "Mushrooms coated in a seasoned batter and deep-fried, often served with salt and pepper.",
+        "foodType": "veg",
+        "price": 259,
+        "photo": "https://cdn.nutrimony.in/rpics/mushroom-saltn-pepper.png",
+        "slug": "mushroom-saltn-pepper",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Mushroom Manchurian",
+        "description": "A Manchurian dish made with mushrooms, offering a hearty and flavorful option.",
+        "foodType": "veg",
+        "price": 259,
+        "photo": "https://cdn.nutrimony.in/rpics/mushroom-manchurian.png",
+        "slug": "mushroom-manchurian",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Mushroom 65",
+        "description": "Crispy fried mushroom pieces marinated in a spicy blend of spices, often served dry.",
+        "foodType": "veg",
+        "price": 259,
+        "photo": "https://cdn.nutrimony.in/rpics/mushroom-65.png",
+        "slug": "mushroom-65",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Chilly Mushroom",
+        "description": "Mushrooms stir-fried with chili peppers and other spices, often served dry or with gravy.",
+        "foodType": "veg",
+        "price": 259,
+        "photo": "https://cdn.nutrimony.in/rpics/chilly-mushroom.png",
+        "slug": "chilly-mushroom",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Bismilla Bath",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 260,
+        "photo": null,
+        "slug": "bismilla-bath",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Green Salad",
+        "description": "",
+        "foodType": "veg",
+        "price": 99,
+        "photo": null,
+        "slug": "green-salad",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      },
+      {
+        "name": "Masala Pappad",
+        "description": "",
+        "foodType": "veg",
+        "price": 89,
+        "photo": null,
+        "slug": "masala-pappad",
+        "categories": [
+          "nwLwFxy4jMz7uViEZElj"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Soft Drinks",
+    "items": [
+      {
+        "name": "Soft Drink 300ML",
+        "description": "",
+        "foodType": "none",
+        "price": 50,
+        "photo": null,
+        "slug": "thums-up-300ml",
+        "categories": [
+          "gJP8uhrFR4UrUnwYZjD8"
+        ]
+      },
+      {
+        "name": "Artos (300ml)",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 50,
+        "photo": null,
+        "slug": "artos",
+        "categories": [
+          "gJP8uhrFR4UrUnwYZjD8"
+        ]
+      },
+      {
+        "name": "Artos (Tin)",
+        "description": "",
+        "foodType": "none",
+        "price": 50,
+        "photo": null,
+        "slug": "artos-tin",
+        "categories": [
+          "gJP8uhrFR4UrUnwYZjD8"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Beverages",
+    "items": [
+      {
+        "name": "Water Bottle ",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 30,
+        "photo": null,
+        "slug": "water-bottle",
+        "categories": [
+          "ZTxXsHD6n22FdbqXZeFD"
+        ]
+      },
+      {
+        "name": "Soda",
+        "description": "",
+        "foodType": "nonVeg",
+        "price": 40,
+        "photo": null,
+        "slug": "soda",
+        "categories": [
+          "ZTxXsHD6n22FdbqXZeFD"
+        ]
+      },
+      {
+        "name": "Butter Milk",
+        "description": "",
+        "foodType": "veg",
+        "price": 79,
+        "photo": null,
+        "slug": "butter-milk",
+        "categories": [
+          "ZTxXsHD6n22FdbqXZeFD"
+        ]
+      },
+      {
+        "name": "Lassi",
+        "description": "",
+        "foodType": "veg",
+        "price": 99,
+        "photo": null,
+        "slug": "lassi",
+        "categories": [
+          "ZTxXsHD6n22FdbqXZeFD"
+        ]
+      },
+      {
+        "name": "Fresh Lime Soda",
+        "description": "",
+        "foodType": "veg",
+        "price": 70,
+        "photo": null,
+        "slug": "fresh-lime-soda",
+        "categories": [
+          "ZTxXsHD6n22FdbqXZeFD"
+        ]
+      },
+      {
+        "name": "Coffee ",
+        "description": "",
+        "foodType": "none",
+        "price": 79,
+        "photo": null,
+        "slug": "coffee",
+        "categories": [
+          "ZTxXsHD6n22FdbqXZeFD"
+        ]
+      },
+      {
+        "name": "Junnu",
+        "description": "",
+        "foodType": "none",
+        "price": 79,
+        "photo": null,
+        "slug": "junnu",
+        "categories": [
+          "ZTxXsHD6n22FdbqXZeFD"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Ice creams",
+    "items": [
+      {
+        "name": "Ice Cream (Pop Stick) ",
+        "description": "",
+        "foodType": "none",
+        "price": 99,
+        "photo": null,
+        "slug": "ice-cream-pop-stick",
+        "categories": [
+          "CvEfNTGYD9oJCCUlj0VY"
+        ]
+      },
+      {
+        "name": "Ice Cream (Scoops)",
+        "description": "",
+        "foodType": "none",
+        "price": 129,
+        "photo": null,
+        "slug": "ice-cream-scooper",
+        "categories": [
+          "CvEfNTGYD9oJCCUlj0VY"
+        ]
+      }
+    ]
+  }
+]

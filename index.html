@@ -223,109 +223,16 @@
       <div class="text-center">
         <div class="section-tag reveal">Our Menu</div>
         <h2 class="section-title reveal reveal-delay-1">Explore the Full Menu</h2>
-        <p class="section-subtitle mx-auto reveal reveal-delay-2">From signature curries to aromatic biryanis — every dish tells a story of coastal Andhra.</p>
+        <p class="section-subtitle mx-auto reveal reveal-delay-2">180+ dishes across 17 categories — from signature curries to aromatic biryanis, every dish tells a story of coastal Andhra.</p>
       </div>
 
       <div class="spice-divider reveal"><span>✦</span></div>
 
-      <!-- Tabs -->
-      <div class="menu-tabs reveal" id="menuTabs">
-        <button class="menu-tab active" data-tab="bowls">Bowls</button>
-        <button class="menu-tab" data-tab="specials">Specials</button>
-        <button class="menu-tab" data-tab="veg-starters">Veg Starters</button>
-        <button class="menu-tab" data-tab="non-veg-starters">Non-Veg Starters</button>
-        <button class="menu-tab" data-tab="main-course">Main Course</button>
-        <button class="menu-tab" data-tab="rice-pulao">Rice / Pulao</button>
-        <button class="menu-tab" data-tab="biryani">Biryani</button>
-      </div>
+      <!-- Tabs (populated by JS) -->
+      <div class="menu-tabs reveal" id="menuTabs"></div>
 
-      <!-- Tab Content: Bowls -->
-      <div class="menu-category active" id="tab-bowls">
-        <div class="menu-items-grid">
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Lemon Rice</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Karivepaku Rice</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Bagara Rice</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Plain Rice</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Veg Pesarakattu Rice</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Chicken Pesarakattu Rice</span><div class="menu-item-line"></div></div>
-        </div>
-      </div>
-
-      <!-- Tab Content: Specials -->
-      <div class="menu-category" id="tab-specials">
-        <div class="menu-items-grid">
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Kshatriya Special Chicken Curry</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Mutton Curry</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Prawns Curry</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Natukodi Curry</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Sora Pidupu</span><div class="menu-item-line"></div></div>
-        </div>
-      </div>
-
-      <!-- Tab Content: Veg Starters -->
-      <div class="menu-category" id="tab-veg-starters">
-        <div class="menu-items-grid">
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Crispy Veg</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Crispy Corn</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Crispy Baby Corn</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Veg Manchurian</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Chilli Mushroom</span><div class="menu-item-line"></div></div>
-        </div>
-      </div>
-
-      <!-- Tab Content: Non-Veg Starters -->
-      <div class="menu-category" id="tab-non-veg-starters">
-        <div class="menu-items-grid">
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Egg 65</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Chilli Egg</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Chicken Kathmandu</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Garlic Chicken</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Chicken 65</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Chilli Chicken</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Honey Chicken</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Chicken Lollipop</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Special Fried Chicken</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Methallu Fish</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Apollo Fish</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Boneless Fish Roasted</span><div class="menu-item-line"></div></div>
-        </div>
-      </div>
-
-      <!-- Tab Content: Main Course -->
-      <div class="menu-category" id="tab-main-course">
-        <div class="menu-items-grid">
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Egg Pulusu</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Chicken Majjiga Pulusu</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Natukodi Pulusu</span><div class="menu-item-line"></div></div>
-        </div>
-      </div>
-
-      <!-- Tab Content: Rice / Pulao -->
-      <div class="menu-category" id="tab-rice-pulao">
-        <div class="menu-items-grid">
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Chicken Fried Piece Pulao</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Natukodi Fried Piece Pulao</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Natukodi Pulao</span><div class="menu-item-line"></div></div>
-        </div>
-      </div>
-
-      <!-- Tab Content: Biryani -->
-      <div class="menu-category" id="tab-biryani">
-        <div class="menu-items-grid">
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Veg Biryani</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot veg"></div><span class="menu-item-name">Kaju Biryani</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Chicken Fried Piece Biryani</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Chicken Mughlai Biryani</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Gongura Chicken Biryani</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Mutton Fried Piece Biryani</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Mutton Mughlai Biryani</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Keema and Prawns Biryani</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Natukodi Fried Piece Biryani</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Natukodi Mughlai Biryani</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Gongura Natukodi Biryani</span><div class="menu-item-line"></div></div>
-          <div class="menu-item"><div class="menu-item-dot non-veg"></div><span class="menu-item-name">Egg Biryani</span><div class="menu-item-line"></div></div>
-        </div>
-      </div>
+      <!-- Menu content (populated by JS) -->
+      <div id="menuContent"></div>
     </div>
   </section>
 
@@ -584,22 +491,110 @@
       document.body.style.overflow = '';
     }
 
-    // ---- Menu Tabs ----
-    const tabs = document.querySelectorAll('.menu-tab');
-    const categories = document.querySelectorAll('.menu-category');
+    // ---- Dynamic Menu from JSON ----
+    const foodEmojis = {
+      "Kshatriya Special's": '👑',
+      'Soup': '🍲',
+      'Tandoori': '🔥',
+      'Bread': '🫓',
+      'Non Veg Starters': '🍗',
+      'Biryani': '🍛',
+      'Curries & Fries': '🥘',
+      'Pulusu': '🥣',
+      'Fried Rice': '🍚',
+      'Tiffins': '🥞',
+      'Bhojanam': '🍽️',
+      'Soups': '🍲',
+      'Curries': '🥬',
+      'Veg Starters': '🥦',
+      'Soft Drinks': '🥤',
+      'Beverages': '☕',
+      'Ice creams': '🍨'
+    };
 
-    tabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        // Remove active from all
-        tabs.forEach(t => t.classList.remove('active'));
-        categories.forEach(c => c.classList.remove('active'));
+    fetch('menu_data.json')
+      .then(r => r.json())
+      .then(menuData => {
+        const tabsContainer = document.getElementById('menuTabs');
+        const contentContainer = document.getElementById('menuContent');
 
-        // Set active
-        tab.classList.add('active');
-        const target = document.getElementById('tab-' + tab.dataset.tab);
-        if (target) target.classList.add('active');
+        menuData.forEach((cat, index) => {
+          const tabId = 'tab-' + cat.category.toLowerCase().replace(/[^a-z0-9]/g, '-');
+
+          // Create tab button
+          const btn = document.createElement('button');
+          btn.className = 'menu-tab' + (index === 0 ? ' active' : '');
+          btn.dataset.tab = tabId;
+          btn.textContent = cat.category;
+          tabsContainer.appendChild(btn);
+
+          // Create category content
+          const section = document.createElement('div');
+          section.className = 'menu-category' + (index === 0 ? ' active' : '');
+          section.id = tabId;
+
+          // Category count
+          const countDiv = document.createElement('div');
+          countDiv.className = 'menu-category-count';
+          countDiv.textContent = `${foodEmojis[cat.category] || '🍽️'} ${cat.items.length} items`;
+          section.appendChild(countDiv);
+
+          // Cards grid
+          const grid = document.createElement('div');
+          grid.className = 'menu-cards-grid';
+
+          cat.items.forEach(item => {
+            const card = document.createElement('div');
+            card.className = 'menu-card';
+
+            const typeClass = item.foodType === 'veg' ? 'veg' : item.foodType === 'egg' ? 'egg' : 'non-veg';
+
+            if (item.photo) {
+              card.innerHTML = `
+                <div class="menu-card-img">
+                  <div class="menu-card-type ${typeClass}"></div>
+                  <img src="${item.photo}" alt="${item.name}" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>${item.name}</h4>
+                  ${item.description ? `<p class="menu-card-desc">${item.description}</p>` : ''}
+                  <span class="menu-card-price">₹${item.price}</span>
+                </div>`;
+            } else {
+              card.innerHTML = `
+                <div class="menu-card-img">
+                  <div class="menu-card-type ${typeClass}"></div>
+                  <div class="menu-card-no-img">${foodEmojis[cat.category] || '🍽️'}</div>
+                </div>
+                <div class="menu-card-body">
+                  <h4>${item.name}</h4>
+                  ${item.description ? `<p class="menu-card-desc">${item.description}</p>` : ''}
+                  <span class="menu-card-price">₹${item.price}</span>
+                </div>`;
+            }
+
+            grid.appendChild(card);
+          });
+
+          section.appendChild(grid);
+          contentContainer.appendChild(section);
+        });
+
+        // Wire up tab clicks
+        document.querySelectorAll('.menu-tab').forEach(tab => {
+          tab.addEventListener('click', () => {
+            document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.menu-category').forEach(c => c.classList.remove('active'));
+            tab.classList.add('active');
+            const target = document.getElementById(tab.dataset.tab);
+            if (target) target.classList.add('active');
+          });
+        });
+      })
+      .catch(err => {
+        console.warn('Menu data not loaded:', err);
+        document.getElementById('menuContent').innerHTML = '<p style="text-align:center;color:#888;padding:2rem;">Menu loading... Please refresh.</p>';
       });
-    });
 
     // ---- Scroll Reveal ----
     const revealElements = document.querySelectorAll('.reveal');
